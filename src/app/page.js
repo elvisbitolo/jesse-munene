@@ -62,6 +62,40 @@ const wards = [
   { name: "Mountain View", label: "Westlands Ward" },
 ];
 
+// Events data - Jesse Munene's campaign events
+const events = [
+  {
+    date: "2025-06-15",
+    title: "Community Barazaza at Kitisuru",
+    description: "Open forum with residents to discuss ward priorities and development projects.",
+  },
+  {
+    date: "2025-05-20",
+    title: "Youth Empowerment Workshop",
+    description: "Skills training and enterprise session for Westlands youth at Githogoro Community Hall.",
+  },
+  {
+    date: "2025-04-12",
+    title: "Infrastructure Meeting at Kangemi",
+    description: "Drainage and road improvement planning session with residents.",
+  },
+  {
+    date: "2025-03-25",
+    title: "Grassroots Fundraising Dinner",
+    description: "Mr. 50K accountability initiative dinner with supporters.",
+  },
+  {
+    date: "2025-02-10",
+    title: "Church Service Blessing",
+    description: "Community worship and political engagement at St. Joseph's Cathedral.",
+  },
+  {
+    date: "2025-01-15",
+    title: "Door-to-Door Campaign Kickoff",
+    description: "Starting the 2027 MP aspirant campaign across all five Westlands wards.",
+  },
+];
+
 export default function Home() {
   return (
     <div className={styles.page}>
@@ -78,7 +112,7 @@ export default function Home() {
             <a href="#about">About</a>
             <a href="#priorities">Priorities</a>
             <a href="#record">Record</a>
-            <a href="#westlands">Westlands</a>
+            <a href="#events">Events</a>
             <a className={styles.navCta} href="#contact">Contact</a>
           </nav>
         </div>
@@ -120,6 +154,7 @@ export default function Home() {
               <div className={styles.portraitCaption}>
                 <strong>Jesse Munene</strong>
                 <span>UDA Aspirant &bull; Westlands</span>
+                <span className={styles.portraitSub}>Mr. 50K</span>
               </div>
             </div>
           </div>
@@ -140,8 +175,8 @@ export default function Home() {
               <div className={styles.trustLabel}>Westlands Wards</div>
             </div>
             <div className={styles.trustItem}>
-              <div className={styles.trustValue}>ODM</div>
-              <div className={styles.trustLabel}>Party</div>
+              <div className={styles.trustValue}>Jan 2025</div>
+              <div className={styles.trustLabel}>Campaign Start</div>
             </div>
           </div>
         </div>
@@ -194,6 +229,30 @@ export default function Home() {
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
                 </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.section} id="events">
+          <div className={styles.container}>
+            <div className={`${styles.sectionHead} ${styles.centered}`}>
+              <p className={styles.sectionEyebrow}>Upcoming Events</p>
+              <h2>Campaign Events & Community Engagement.</h2>
+              <p>Jesse Munene is actively engaging Westlands residents through grassroots events and meetings.</p>
+            </div>
+            <div className={styles.eventsGrid}>
+              {events.map((event) => (
+                <div className={styles.eventCard} key={event.date}>
+                  <div className={styles.eventDate}>
+                    <span>{event.date.split("-")[2]}</span>
+                    <span>{event.date.split("-")[1]}</span>
+                  </div>
+                  <div className={styles.eventInfo}>
+                    <h3>{event.title}</h3>
+                    <p>{event.description}</p>
+                  </div>
+                </div>
               ))}
             </div>
           </div>
@@ -302,6 +361,7 @@ export default function Home() {
                 <li><a href="#about">About</a></li>
                 <li><a href="#priorities">Priorities</a></li>
                 <li><a href="#record">Public Record</a></li>
+                <li><a href="#events">Events</a></li>
                 <li><a href="#westlands">Westlands</a></li>
               </ul>
             </div>
