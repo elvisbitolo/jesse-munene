@@ -305,10 +305,25 @@
 
 @media (max-width: 680px) {
   .container { width: min(100% - 40px, 520px); }
-  .headerInner { min-height: 72px; }
-  .nav { gap: 13px; }
-  .nav a:not(.navCta) { display: none; }
-  .nav .navCta { padding: 11px 13px; font-size: 9px; }
+  .headerInner {
+    min-height: 0;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-block: 12px;
+  }
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .nav a {
+    display: inline-flex;
+    align-items: center;
+    font-size: 9px;
+    letter-spacing: .025em;
+    white-space: nowrap;
+  }
+  .nav .navCta { padding: 9px 10px; font-size: 9px; }
   .brandMark { width: 40px; height: 40px; }
   .brandName { font-size: 15px; }
   .heroGrid { grid-template-columns: 1fr; gap: 55px; padding-block: 70px 75px; }

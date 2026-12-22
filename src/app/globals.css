@@ -1,7 +1,15 @@
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 html, body { min-height: 100%; margin: 0; }
 body { font-family: Arial, Helvetica, sans-serif; }
 a { color: inherit; }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #d45b52;
+  outline-offset: 4px;
+}
 button, input, textarea, select { font: inherit; }
 ::selection { color: #fff; background: #123b83; }
