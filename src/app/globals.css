@@ -1,16 +1,14 @@
-/* JESSE MUNENE - CUSTOM "MR. 50K" DESIGN */
-/* Color scheme: Reflecting "Mr. 50K" identity - Green & Gold for accountability */
+/* JESSE MUNENE - CUSTOM "MR. 50K" DESIGN - FULLY RESPONSIVE */
 :root {
   --munene-green: #2e7d32;
   --munene-green-light: #4caf50;
   --munene-gold: #f57f17;
   --munene-gold-soft: #ffb74d;
-  --munene-dark: #1b5e20;
   --mint: #e8f5e9;
   --max: 1200px;
 }
 
-/* Base - removed * selector for CSS Modules purity */
+/* Base - pure selectors only */
 html, body { max-width: 100vw; overflow-x: hidden; }
 body {
   min-height: 100%;
@@ -37,11 +35,7 @@ body {
 
 /* Hero */
 .hero { position: relative; min-height: 700px; color: #1b5e20; overflow: hidden; }
-.heroBg { position: absolute; inset: 0; background:
-  linear-gradient(180deg, rgba(46, 125, 50, 0.85) 0%, rgba(30, 165, 70, 0.92) 100%),
-  linear-gradient(135deg, var(--munene-green) 0%, var(--munene-green-light) 100%),
-  url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
-}
+.heroBg { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(46, 125, 50, 0.85) 0%, rgba(30, 165, 70, 0.92) 100%), url('https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; }
 .heroInner { position: relative; min-height: 700px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; padding: 120px 40px; }
 .heroCopy { align-self: center; }
 .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.3em; text-transform: uppercase; color: var(--munene-gold); margin-bottom: 32px; position: relative; padding-left: 52px; }
@@ -92,6 +86,16 @@ body {
 .priorityCard h3 { margin: 0 0 16px; font-family: "Playfair Display", Georgia, serif; font-size: 28px; color: #1b5e20; line-height: 1.3; }
 .priorityCard p { margin: 0; color: #555555; font-size: 17px; line-height: 1.7; }
 
+/* Events - NEW */
+.eventsGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+.eventCard { background: var(--mint); border: 2px solid var(--munene-gold); border-radius: 16px; padding: 32px; transition: transform 0.3s, box-shadow 0.3s; }
+.eventCard:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+.eventDate { text-align: center; margin-bottom: 20px; }
+.eventDate span:first-child { font-size: 28px; font-family: "Playfair Display", Georgia, serif; color: var(--munene-green); display: block; }
+.eventDate span:last-child { font-size: 14px; color: var(--munene-gold); text-transform: uppercase; letter-spacing: 0.1em; }
+.eventCard h3 { margin: 0 0 12px; font-size: 20px; color: #1b5e20; line-height: 1.3; }
+.eventCard p { margin: 0; font-size: 16px; color: #555555; line-height: 1.6; }
+
 /* Record */
 .recordGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
 .recordImageWrap { position: relative; }
@@ -137,10 +141,12 @@ body {
 .footerBottom { display: flex; justify-content: space-between; gap: 32px; padding: 32px 0 0; font-size: 13px; color: #555555; line-height: 1.7; }
 .footerBottom p { margin: 0; max-width: 720px; }
 
+/* Mobile Responsive */
 @media (max-width: 1200px) {
   .heroInner { grid-template-columns: 1fr; gap: 40px; }
   .aboutGrid, .recordGrid { grid-template-columns: 1fr; gap: 40px; }
   .trustGrid { grid-template-columns: 1fr 1fr; }
+  .eventsGrid { grid-template-columns: 1fr; }
   .wardsGrid { grid-template-columns: repeat(3, 1fr); }
   .footerGrid { grid-template-columns: 1fr 1fr; }
 }
