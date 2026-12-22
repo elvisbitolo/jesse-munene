@@ -354,3 +354,102 @@
 @media (prefers-reduced-motion: reduce) {
   .page *, .page *::before, .page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+
+/* Expanded campaign information sections */
+.goalSection, .principlesSection { padding-block: 108px; }
+.goalSection { color: #fff; background: var(--blue-deep); }
+.goalIntro { max-width: 720px; margin-bottom: 48px; }
+.goalIntro .sectionKicker { color: #e7a19b; }
+.goalIntro h2, .partyCopy h2, .faqIntro h2 {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(40px, 5vw, 62px);
+  line-height: 1.04;
+  letter-spacing: -.055em;
+}
+.goalIntro h2 span, .partyCopy h2 span, .faqIntro h2 span { color: #d5a09b; }
+.goalIntro > p:last-child {
+  max-width: 650px;
+  margin: 20px 0 0;
+  color: #d5def0;
+  font-size: 17px;
+  line-height: 1.85;
+}
+.goalGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.goalCard {
+  position: relative;
+  min-height: 260px;
+  padding: 30px;
+  color: var(--ink);
+  background: #fff;
+  border-top: 4px solid var(--red);
+}
+.goalIndex { color: var(--red); font-size: 11px; font-weight: 900; letter-spacing: .15em; }
+.goalCard > strong { display: block; margin-top: 28px; color: var(--blue); font-size: clamp(38px, 4vw, 52px); line-height: 1; letter-spacing: -.06em; }
+.goalCard h3 { margin: 14px 0 8px; color: var(--blue-deep); font-size: 17px; }
+.goalCard p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.goalFootnote { margin: 25px 0 0; color: #c8d6f0; font-size: 12px; line-height: 1.7; }
+.wardCard p { margin: -7px 0 22px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+.wardClosing {
+  display: flex; align-items: center; gap: 24px; margin-top: 28px;
+  padding: 24px 28px; background: #fff; border: 1px solid var(--line);
+}
+.wardClosingMark { flex: 0 0 auto; color: var(--red); font-size: 22px; font-weight: 900; letter-spacing: -.04em; }
+.wardClosing p { margin: 0; color: #4e5b72; font-size: 14px; line-height: 1.7; }
+.partySection { padding-block: 105px; background: #f4f6fa; }
+.partyGrid { display: grid; grid-template-columns: .65fr 1.35fr; gap: 90px; align-items: center; }
+.partySeal {
+  width: min(100%, 300px); aspect-ratio: 1; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; justify-self: center;
+  color: #fff; background: var(--blue); border: 12px solid #fff; outline: 1px solid var(--line);
+  border-radius: 50%; box-shadow: 0 20px 55px rgba(20,33,58,.10);
+}
+.partySeal span { font-size: 68px; font-weight: 900; letter-spacing: -.08em; }
+.partySeal small { color: #dce7fa; font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.partyCopy h2 { color: var(--blue-deep); }
+.partyCopy h2 span { color: var(--red); }
+.partyCopy > p:not(.sectionKicker) { color: #4e5b72; font-size: 16px; line-height: 1.85; }
+.partyTag { display: inline-flex; margin-top: 12px; padding: 10px 14px; color: var(--blue); background: #fff; border: 1px solid var(--line); font-size: 10px; font-weight: 900; letter-spacing: .13em; }
+.principlesSection { background: #fff; }
+.principlesGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.principlesGrid article { padding: 28px; border: 1px solid var(--line); border-top: 3px solid var(--blue); background: #fff; }
+.principlesGrid article > span { color: var(--red); font-size: 11px; font-weight: 900; letter-spacing: .15em; }
+.principlesGrid h3 { margin: 25px 0 10px; color: var(--blue-deep); font-size: 19px; }
+.principlesGrid p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.faqSection { padding-block: 108px; background: #f4f6fa; }
+.faqGrid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; align-items: start; }
+.faqIntro { position: sticky; top: 130px; }
+.faqIntro h2 { color: var(--blue-deep); }
+.faqIntro h2 span { color: var(--red); }
+.faqIntro > p:last-child { color: var(--muted); font-size: 16px; line-height: 1.8; }
+.faqItem { padding: 22px 0; border-bottom: 1px solid #d5ddea; }
+.faqItem:first-child { border-top: 1px solid #d5ddea; }
+.faqItem summary { display: flex; align-items: flex-start; gap: 16px; color: var(--blue-deep); font-size: 16px; font-weight: 800; line-height: 1.5; cursor: pointer; list-style: none; }
+.faqItem summary::-webkit-details-marker { display: none; }
+.faqItem summary::after { content: "+"; margin-left: auto; color: var(--red); font-size: 22px; line-height: 1; }
+.faqItem[open] summary::after { content: "−"; }
+.faqItem summary span { color: var(--red); font-size: 10px; letter-spacing: .12em; padding-top: 4px; }
+.faqItem > p { margin: 14px 30px 0; color: #56637a; font-size: 14px; line-height: 1.85; }
+.nav a:focus-visible, .brand:focus-visible, .footerBrand:focus-visible,
+.buttonPrimary:focus-visible, .buttonSecondary:focus-visible, .buttonLight:focus-visible,
+.faqItem summary:focus-visible { outline: 3px solid #d45b52; outline-offset: 4px; }
+
+@media (max-width: 900px) {
+  .nav { flex-wrap: wrap; justify-content: flex-end; gap: 12px 16px; }
+  .partyGrid { gap: 45px; }
+  .faqGrid { gap: 45px; }
+}
+@media (max-width: 680px) {
+  .nav { justify-content: flex-start; gap: 10px 15px; padding-bottom: 4px; }
+  .nav a { font-size: 9px; }
+  .goalSection, .principlesSection, .faqSection, .partySection { padding-block: 75px; }
+  .goalGrid, .principlesGrid { grid-template-columns: 1fr; }
+  .goalCard { min-height: 0; }
+  .goalCard > strong { margin-top: 18px; }
+  .partyGrid, .faqGrid { grid-template-columns: 1fr; gap: 35px; }
+  .partySeal { width: 190px; }
+  .partySeal span { font-size: 50px; }
+  .faqIntro { position: static; }
+  .wardClosing { align-items: flex-start; gap: 15px; padding: 20px; }
+}
