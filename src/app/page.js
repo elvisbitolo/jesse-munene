@@ -145,10 +145,10 @@ export default function Home() {
               <div className={styles.heroPortraitFrame} aria-hidden="true" />
               <Image
                 className={styles.portraitImg}
-                src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80"
+                src="/jesse-munene-portrait.png"
                 alt="Portrait of Jesse Munene"
-                width={940}
-                height={1240}
+                width={206}
+                height={206}
                 priority
               />
               <div className={styles.portraitCaption}>

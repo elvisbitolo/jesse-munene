@@ -17,6 +17,9 @@ export const metadata = {
   title: "Jesse Munene | For Westlands MP 2027",
   description:
     "Official campaign profile of Jesse Munene, aspiring Member of Parliament for Westlands Constituency, 2027.",
+  icons: {
+    icon: "/jesse-munene-portrait.png",
+  },
 };
 
 export default function RootLayout({ children }) {
