@@ -1,22 +1,9 @@
-import { Playfair_Display, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 
-const playfair = Playfair_Display({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["600", "700"],
-});
-
-const sourceSans = Source_Sans_3({
-  variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
 export const metadata = {
-  title: "Jesse Munene | For Westlands MP 2027",
+  title: "Jesse Munene | Mr. 50K for Westlands 2027",
   description:
-    "Official campaign profile of Jesse Munene, aspiring Member of Parliament for Westlands Constituency, 2027.",
+    "Jesse Munene’s Mr. 50K campaign for 50,000 votes across the five wards of Westlands Constituency in the 2027 General Election.",
   icons: {
     icon: "/jesse-munene-portrait.png",
   },
@@ -24,7 +11,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${playfair.variable} ${sourceSans.variable}`}>
+    <html lang="en">
       <body>{children}</body>
     </html>
   );
