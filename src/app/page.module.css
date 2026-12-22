@@ -283,6 +283,7 @@
 .contactInner h2 { color: #fff; }
 .contactInner > p:not(.sectionKicker) { max-width: 600px; margin: 22px auto 30px; color: #d5def0; font-size: 16px; line-height: 1.8; }
 .buttonLight { color: var(--blue-deep); background: #fff; }
+.contactActions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
 
 .footer { padding-block: 30px; color: #d5def0; background: #061b43; }
 .footerInner { display: flex; align-items: center; justify-content: space-between; gap: 25px; }

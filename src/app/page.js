@@ -293,11 +293,20 @@ export default function Home() {
             <p className={styles.sectionKicker}>08 / Contact and information</p>
             <h2>Follow the campaign information.</h2>
             <p>
-              This website will serve as a reference point for confirmed
-              campaign information. Official contact channels and public
-              participation details will be added here after they are confirmed.
+              Follow this website for verified campaign information and
+              announcements, or follow Jesse Munene on Instagram.
             </p>
-            <a className={styles.buttonLight} href="#top">Return to the top</a>
+            <div className={styles.contactActions}>
+              <a
+                className={styles.buttonLight}
+                href="https://www.instagram.com/jessemunene_/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+              <a className={styles.buttonLight} href="#top">Return to the top</a>
+            </div>
           </div>
         </section>
       </main>
