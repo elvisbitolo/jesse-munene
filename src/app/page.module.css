@@ -293,9 +293,16 @@
 .footerBrand strong { color: #fff; font-size: 13px; }
 .footerBrand small { color: #aabbdc; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
 .footerInner > p, .footerCopyright { margin: 0; color: #aabbdc; font-size: 10px; }
-.developerCredit { color: #aabbdc; font-size: 10px; text-decoration: none; transition: color .2s ease; }
-.developerCredit:hover { color: #fff; }
-.developerCredit:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.developerCredit {
+  color: #d98763;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.developerCredit:hover { color: #f0b18f; }
+.developerCredit:focus-visible { outline: 2px solid #d98763; outline-offset: 4px; }
 
 @media (max-width: 900px) {
   .heroGrid { grid-template-columns: 1fr .8fr; gap: 38px; }
