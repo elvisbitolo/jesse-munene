@@ -319,7 +319,7 @@ export default function Home() {
           </a>
           <p>Wiper Patriotic Front · Westlands Constituency, Nairobi</p>
           <span className={styles.footerCopyright}>© 2026 Jesse Munene campaign website</span>
-          <a className={styles.developerCredit} href="https://elvis-bitolo.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Elvis Bitolo - Full-Stack Software Developer">Designed &amp; Developed by Elvis Bitolo</a>
+          <a className={styles.developerCredit} href="https://elvis-bitolo.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Elvis Bitolo’s portfolio — opens in a new tab">Designed &amp; Developed by Elvis Bitolo <span className={styles.developerArrow} aria-hidden="true">↗</span></a>
         </div>
       </footer>
     </div>
